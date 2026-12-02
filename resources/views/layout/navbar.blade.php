@@ -31,6 +31,7 @@
                             </li>
                         @endif
                         <li class="nav-item">
+                            <a href="{{route('admin')}}" class="nav-link"></a>
                             {{\Illuminate\Support\Facades\Auth::user()->login}}
                         </li>
                     </ul>

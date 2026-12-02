@@ -40,4 +40,13 @@ class UserController extends Controller
         Auth::logout();
         return redirect()->route('registration');
     }
+    public function user_profile(Request $request){
+        return view('user.userProfile');
+    }
+    public function update_profile(Request $request){
+        //
+    }
+    public function destroy(Request $request){
+
+    }
 }

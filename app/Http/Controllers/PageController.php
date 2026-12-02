@@ -21,4 +21,7 @@ class PageController extends Controller
     public function artifacts_create() {
         return view('pages.arts.artifactCreate');
     }
+    public function admin_index() {
+        return view('admin.admin');
+    }
 }

@@ -5,21 +5,37 @@
 @section('content')
     <h1>Добавление</h1>
 
-    <form>
+    <form method="post" action="{{route('artifacts.create.add')}}" enctype="multipart/form-data">
+        @csrf
         <div class="mb-3">
-            <label for="exampleInputEmail1" class="form-label">Email address</label>
-            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
-            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+            <label for="title" class="form-label">Заголовок</label>
+            <input type="text" class="form-control" id="title" name="title" aria-describedby="emailHelp">
         </div>
         <div class="mb-3">
-            <label for="exampleInputPassword1" class="form-label">Password</label>
-            <input type="password" class="form-control" id="exampleInputPassword1">
+            <label for="date" class="form-label">Укажите дату (необязательно)</label>
+            <input type="date" class="form-control" id="date" name="date">
         </div>
-        <div class="mb-3 form-check">
-            <input type="checkbox" class="form-check-input" id="exampleCheck1">
-            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+        <div class="mb-3">
+            <label for="description" class="form-label">Развернуто опишите</label>
+            <textarea type="date" class="form-control" id="description" name="description"></textarea>
         </div>
-        <button type="submit" class="btn btn-primary">Submit</button>
+        <select class="form-select" aria-label="Default select example" id="mood" name="mood">
+            <option selected>Выбор настроения</option>
+            <option value="1">One</option>
+            <option value="2">Two</option>
+            <option value="3">Three</option>
+        </select>
+        <select class="form-select" aria-label="Default select example" id="category" name="category">
+            <option selected>Выбор категории</option>
+            <option value="1">One</option>
+            <option value="2">Two</option>
+            <option value="3">Three</option>
+        </select>
+        <div class="mb-3">
+            <label for="sound_path" class="form-label">Добавить музыку (необязательно)</label>
+            <input type="file" class="form-control" id="date" name="date">
+        </div>
+        <button type="submit" class="btn btn-primary">Добавить</button>
     </form>
 
 @endsection

@@ -25,6 +25,11 @@
                         <li class="nav-item">
                             <a href="{{route('user.logout')}}" class="nav-link">Выйти</a>
                         </li>
+                        @if(\Illuminate\Support\Facades\Auth::user()->role == 2)
+                            <li class="nav-item">
+                                <a href="{{route('admin')}}" class="nav-link">Панель администратора</a>
+                            </li>
+                        @endif
                         <li class="nav-item">
                             {{\Illuminate\Support\Facades\Auth::user()->login}}
                         </li>

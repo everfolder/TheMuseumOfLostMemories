@@ -9,6 +9,15 @@ use Illuminate\Support\Facades\Auth;
 class UserController extends Controller
 {
     public function register(Request $request){
+
+        $request->validate([
+            'login' => 'required|unique:users|max:255|min:3',
+            'email' => 'required',
+            'password' => 'required|min:8',
+            'fio' => '', // чото я не знаю как сделать под такое валидацию
+            'check'=> 'required',
+        ]);
+
         $user = new User();
         $user->login = $request->login;
         $user->fio = $request->fio;

@@ -18,9 +18,22 @@ class ArtifactController extends Controller
     /**
      * Show the form for creating a new resource.
      */
-    public function create()
+    public function create(Request $request)
     {
-        //
+//        dd($request->all());
+        $request->validate([
+            'title' => 'required',
+            'description' => 'required',
+            'category' => 'required',
+            'mood' => 'required',
+            'date' => 'nullable|date:before_or_equal:today',
+            'sound_path' => 'nullable|file|mines:mp3',
+        ]);
+        $artifact = new Artifact();
+//        $request->title = $artifact->title;
+//        $request->date = $artifact->date;
+//
+//        if (session()->has('file')) {}
     }
 
     /**

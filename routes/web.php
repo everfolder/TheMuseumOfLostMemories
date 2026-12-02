@@ -12,3 +12,5 @@ Route::post('/auth/login', [\App\Http\Controllers\UserController::class, 'login'
 Route::post('/auth/logout', [\App\Http\Controllers\UserController::class, 'logout'])->name('user.logout');
 
 Route::get('/artifacts', [\App\Http\Controllers\PageController::class, 'artifacts'])->name('artifacts');
+Route::get('/artifacts/create', [\App\Http\Controllers\PageController::class, 'artifacts_create'])->name('artifacts.create');
+Route::get('/artifacts/create/add', [\App\Http\Controllers\ArtifactController::class, 'create'])->name('artifacts.create.add');

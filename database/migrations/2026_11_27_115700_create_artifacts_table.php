@@ -13,6 +13,12 @@ return new class extends Migration
     {
         Schema::create('artifacts', function (Blueprint $table) {
             $table->id();
+            $table->string('title')->unique();
+            $table->string('date')->nullable();
+            $table->text('description');
+            $table->string('mood');
+            $table->string('sound_path')->nullable();
+            $table->integer('number_likes');
             $table->timestamps();
         });
     }

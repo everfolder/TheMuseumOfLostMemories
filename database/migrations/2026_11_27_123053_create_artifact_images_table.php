@@ -13,7 +13,6 @@ return new class extends Migration
     {
         Schema::create('artifact_images', function (Blueprint $table) {
             $table->id();
-//            Что делать с удалением картинки? Я думаю зачем пользователю ваще ее удалять как бэ из таблицы image
             $table->foreignIdFor(\App\Models\Artifact::class)->constrained()->cascadeOnDelete()->cascadeOnUpdate();
             $table->foreignIdFor(\App\Models\Image::class)->constrained()->cascadeOnDelete()->cascadeOnUpdate();
             $table->timestamps();

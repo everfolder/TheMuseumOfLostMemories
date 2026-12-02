@@ -2,10 +2,10 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\artifactCategory;
+use App\Models\artifactTag;
 use Illuminate\Http\Request;
 
-class ArtifactCategoryController extends Controller
+class ArtifactTagController extends Controller
 {
     /**
      * Display a listing of the resource.
@@ -34,7 +34,7 @@ class ArtifactCategoryController extends Controller
     /**
      * Display the specified resource.
      */
-    public function show(artifactCategory $artifactCategory)
+    public function show(artifactTag $artifactTag)
     {
         //
     }
@@ -42,7 +42,7 @@ class ArtifactCategoryController extends Controller
     /**
      * Show the form for editing the specified resource.
      */
-    public function edit(artifactCategory $artifactCategory)
+    public function edit(artifactTag $artifactTag)
     {
         //
     }
@@ -50,7 +50,7 @@ class ArtifactCategoryController extends Controller
     /**
      * Update the specified resource in storage.
      */
-    public function update(Request $request, artifactCategory $artifactCategory)
+    public function update(Request $request, artifactTag $artifactTag)
     {
         //
     }
@@ -58,7 +58,7 @@ class ArtifactCategoryController extends Controller
     /**
      * Remove the specified resource from storage.
      */
-    public function destroy(artifactCategory $artifactCategory)
+    public function destroy(artifactTag $artifactTag)
     {
         //
     }

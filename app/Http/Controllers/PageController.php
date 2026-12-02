@@ -18,4 +18,7 @@ class PageController extends Controller
     public function artifacts() {
         return view('pages.arts.artifacts');
     }
+    public function artifacts_create() {
+        return view('pages.arts.artifactCreate');
+    }
 }

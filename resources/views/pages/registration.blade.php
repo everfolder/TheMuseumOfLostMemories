@@ -22,17 +22,17 @@
                 </div>
             </div>
             <div class="mb-3">
-                <label for="password" class="form-label">Пароль</label>
-                <input type="password" class="form-control @error('password') is-invalid @enderror" id="password" name="password">
-                <div class="invalid-feedback" id="validationServerUsernameFeedback">
-                    @error('password') {{$message}} @enderror
-                </div>
-            </div>
-            <div class="mb-3">
                 <label for="email" class="form-label">Адрес электронной почты</label>
                 <input type="email" class="form-control @error('email') is-invalid @enderror" id="email" name="email" aria-describedby="emailHelp">
                 <div class="invalid-feedback" id="validationServerUsernameFeedback">
                     @error('email') {{$message}} @enderror
+                </div>
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">Пароль</label>
+                <input type="password" class="form-control @error('password') is-invalid @enderror" id="password" name="password">
+                <div class="invalid-feedback" id="validationServerUsernameFeedback">
+                    @error('password') {{$message}} @enderror
                 </div>
             </div>
             <div class="mb-3 form-check">

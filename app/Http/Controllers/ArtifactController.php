@@ -30,10 +30,14 @@ class ArtifactController extends Controller
             'sound_path' => 'nullable|file|mines:mp3',
         ]);
         $artifact = new Artifact();
-//        $request->title = $artifact->title;
-//        $request->date = $artifact->date;
-//
-//        if (session()->has('file')) {}
+        $artifact->title = $request->title;
+        $artifact->date = $request->date;
+        $path = $request->file('sound_path')->store('sounds');
+        $artifact->sound_path = $path;
+        $artifact->mood = $request->mood;
+        $artifact->category = $request->category;
+
+        $artifact->save();
     }
 
     /**

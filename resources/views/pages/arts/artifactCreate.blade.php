@@ -21,15 +21,15 @@
         </div>
         <select class="form-select" aria-label="Default select example" id="mood" name="mood">
             <option selected>Выбор настроения</option>
-            <option value="1">One</option>
-            <option value="2">Two</option>
-            <option value="3">Three</option>
+            <option value="One">One</option>
+            <option value="Two">Two</option>
+            <option value="Three">Three</option>
         </select>
         <select class="form-select" aria-label="Default select example" id="category" name="category">
             <option selected>Выбор категории</option>
-            <option value="1">One</option>
-            <option value="2">Two</option>
-            <option value="3">Three</option>
+            <option value="One">One</option>
+            <option value="Two">Two</option>
+            <option value="Three">Three</option>
         </select>
         <div class="mb-3">
             <label for="sound_path" class="form-label">Добавить музыку (необязательно)</label>

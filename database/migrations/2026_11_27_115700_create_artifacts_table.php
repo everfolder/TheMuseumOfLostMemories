@@ -18,7 +18,7 @@ return new class extends Migration
             $table->text('description');
             $table->string('mood');
             $table->string('sound_path')->nullable();
-            $table->integer('number_likes');
+            $table->integer('number_likes')->nullable()->default(0);
             $table->timestamps();
         });
     }

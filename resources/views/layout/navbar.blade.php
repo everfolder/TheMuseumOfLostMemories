@@ -21,13 +21,18 @@
             </ul>
             @auth()
                 <div class="d-flex">
-                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 align-items-center">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex align-items-center">
                         <li class="nav-item">
                             <a href="{{route('user.logout')}}" class="nav-link">Выйти</a>
                         </li>
                         @if(\Illuminate\Support\Facades\Auth::user()->role == 2)
                             <li class="nav-item">
                                 <a href="{{route('admin')}}" class="nav-link">Панель администратора</a>
+                            </li>
+                        @endif
+                        @if(\Illuminate\Support\Facades\Auth::user()->role == 1)
+                            <li class="nav-item">
+                                <a href="{{route('tutor')}}" class="nav-link">Панель куратора</a>
                             </li>
                         @endif
                         <li class="nav-item">

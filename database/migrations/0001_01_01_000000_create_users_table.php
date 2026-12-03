@@ -16,7 +16,7 @@ return new class extends Migration
             $table->string('fio');
             $table->string('login')->unique();
             $table->string('email')->unique();
-            $table->integer('role');
+            $table->integer('role')->nullable()->default(0);
             $table->string('password');
             $table->rememberToken();
             $table->timestamps();
